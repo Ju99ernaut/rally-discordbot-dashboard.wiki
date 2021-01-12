@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to the rally-discordbot-dashboard wiki! This page is going to give a few pointers about the UI and how to navigate around.
+This page is going to give a few pointers about the UI and how to navigate around.
 
 ## Homepage
 
